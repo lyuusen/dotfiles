@@ -1,0 +1,20 @@
+[user]
+
+name = "Lev Usenko"
+email = "lyuusen@gmail.com"
+
+[core]
+
+autocrlf = "input"
+excludesfile = "~/.gitignore"
+
+[fetch]
+
+prune = true
+
+[init]
+
+defaultBranch = "main"
+
+[includeIf "gitdir:~/Work/"]
+  path = "~/.gitconfig.work"
